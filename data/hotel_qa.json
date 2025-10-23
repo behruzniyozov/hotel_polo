@@ -1,0 +1,194 @@
+[
+    {
+        "question": "What amenities are in standard rooms?",
+        "answer": "Standard rooms provide water, Tefal, table and chairs, air conditioning, TV, WiFi, towels (large and small), soap, toothbrush, and toothpaste. Rooms are 2-person capacity."
+    },
+    {
+        "question": "What amenities are in Lux rooms?",
+        "answer": "Lux rooms provide the same amenities as standard rooms: water, Tefal, table and chairs, air conditioning, TV, WiFi, towels, soap, toothbrush, and toothpaste. They are larger and have multiple bed types."
+    },
+    {
+        "question": "How many rooms are there in the hotel?",
+        "answer": "There are 25 rooms in total: 12 standard rooms and 13 Lux rooms."
+    },
+    {
+        "question": "How many standard rooms are on each floor?",
+        "answer": "Standard rooms: 6 on the first floor and 6 on the second floor."
+    },
+    {
+        "question": "What are the bed types in standard rooms?",
+        "answer": "First-floor standard rooms have one 2-person bed; second-floor standard rooms may have 2 separate beds."
+    },
+    {
+        "question": "What are the bed types in Lux rooms?",
+        "answer": "Lux rooms have 3-person beds, 7 rooms with separate beds, and 1 double bedroom."
+    },
+    {
+        "question": "What is the price of standard rooms?",
+        "answer": "First-floor standard rooms cost 400,000 so'm; second-floor standard rooms cost 500,000 so'm."
+    },
+    {
+        "question": "What is the price of Lux rooms?",
+        "answer": "Lux rooms cost between 500,000 and 800,000 so'm depending on the bed type and size."
+    },
+    {
+        "question": "Are the rooms quiet?",
+        "answer": "Second-floor standard rooms are larger and quieter compared to first-floor rooms. Lux rooms are designed to minimize disturbances as well."
+    },
+    {
+        "question": "Is WiFi available in all rooms?",
+        "answer": "Yes, WiFi is available in all rooms."
+    },
+    {
+        "question": "Are the rooms air-conditioned?",
+        "answer": "Yes, all rooms have air conditioning."
+    },
+    {
+        "question": "Do rooms have TVs?",
+        "answer": "Yes, all rooms are equipped with a TV."
+    },
+    {
+        "question": "Are towels provided in rooms?",
+        "answer": "Yes, both large and small towels are provided in all rooms."
+    },
+    {
+        "question": "Are toiletries provided?",
+        "answer": "Yes, all rooms have soap, toothbrush, and toothpaste."
+    },
+    {
+        "question": "Is smoking allowed in the rooms?",
+        "answer": "Smoking is not allowed in any room. Violation incurs a fine of 500,000 so'm."
+    },
+    {
+        "question": "Can guests disturb other rooms?",
+        "answer": "No, guests must not disturb other rooms by noise or slamming doors."
+    },
+    {
+        "question": "What are the check-in and check-out times?",
+        "answer": "Check-in is at 14:00 (2 PM) and check-out is at 12:00 (noon)."
+    },
+    {
+        "question": "Are meals included in the room price?",
+        "answer": "No, rooms do not include breakfast, lunch, or dinner."
+    },
+    {
+        "question": "Is there a fine for losing the room card?",
+        "answer": "Yes, a fine of 10$ applies if the room card is lost."
+    },
+    {
+        "question": "What documents are required for booking?",
+        "answer": "The person booking must provide their passport and the passports of all guests staying in the room."
+    },
+    {
+        "question": "Are rooms suitable for mixed-gender groups?",
+        "answer": "No, rooms can only be booked for guests of the same gender."
+    },
+    {
+        "question": "Are there fines for damaging room items?",
+        "answer": "Yes, fines apply: 300,000 so'm for standard rooms (1–2 hours of damage), 400,000 so'm for Lux rooms."
+    },
+    {
+        "question": "Are first-floor standard rooms smaller than second-floor?",
+        "answer": "Yes, first-floor standard rooms are smaller compared to second-floor standard rooms."
+    },
+    {
+        "question": "Do all rooms face outside?",
+        "answer": "Second-floor standard rooms and Lux rooms have windows facing outside."
+    },
+    {
+        "question": "How is the room design?",
+        "answer": "Rooms have modern renovations, light-colored walls, white and gray curtains, 12-unit air conditioner, 42-inch TV, wardrobe for clothes, shoe racks, and reading lamps beside each bed."
+    },
+    {
+        "question": "How many guests can stay in each room?",
+        "answer": "Standard rooms accommodate 2 guests; Lux rooms vary: 3-person minimum, some with 7 separate beds, and one double bedroom."
+    },
+    {
+        "question": "Are there separate beds in any room?",
+        "answer": "Yes, some second-floor standard rooms and several Lux rooms have separate beds."
+    },
+    {
+        "question": "Is air conditioning the same in all rooms?",
+        "answer": "Yes, all rooms have the same type of air conditioning unit."
+    },
+    {
+        "question": "Can guests use electrical appliances in rooms?",
+        "answer": "Yes, rooms provide electrical appliances such as Tefal."
+    },
+    {
+        "question": "Are the room rules strictly enforced?",
+        "answer": "Yes, all hotel rules, fines, and policies are strictly enforced."
+    },
+    {
+        "question": "Are first-floor rooms noisier?",
+        "answer": "Yes, first-floor standard rooms may be slightly noisier than second-floor rooms."
+    },
+    {
+        "question": "Is there a desk and chairs in rooms?",
+        "answer": "Yes, all rooms have a table and chairs."
+    },
+    {
+        "question": "Can guests check-in earlier than 2 PM?",
+        "answer": "Standard check-in is at 14:00; early check-in is subject to availability and may incur additional charges."
+    },
+    {
+        "question": "Are toiletries replenished daily?",
+        "answer": "Yes, towels, soap, and other toiletries are replenished as needed."
+    },
+    {
+        "question": "Is water provided in all rooms?",
+        "answer": "Yes, drinking water is provided in every room."
+    },
+    {
+        "question": "Are rooms on the second floor larger?",
+        "answer": "Yes, second-floor standard rooms are larger and more spacious."
+    },
+    {
+        "question": "Are there reading lamps in rooms?",
+        "answer": "Yes, each bed has a reading lamp."
+    },
+    {
+        "question": "Do rooms have wardrobes?",
+        "answer": "Yes, rooms have wardrobes and shelves for clothes and shoes."
+    },
+    {
+        "question": "Is there a penalty for disturbing others?",
+        "answer": "Yes, guests must not disturb others; violations can lead to warnings or penalties."
+    },
+    {
+        "question": "Are there any rooms for 3 guests?",
+        "answer": "Yes, Lux rooms have a minimum of 3-person capacity."
+    },
+    {
+        "question": "Can I book more than one room at a time?",
+        "answer": "Yes, multiple rooms can be booked, respecting the same gender rule per room."
+    },
+    {
+        "question": "Are room windows large?",
+        "answer": "Yes, second-floor standard rooms and Lux rooms have large windows facing outside."
+    },
+    {
+        "question": "Is breakfast optional?",
+        "answer": "No, breakfast is not provided, but guests can order food externally."
+    },
+    {
+        "question": "Are rooms equipped with TVs?",
+        "answer": "Yes, all rooms have a 42-inch TV."
+    },
+    {
+        "question": "Can guests bring additional guests?",
+        "answer": "Only the registered guests with passports are allowed; no extra unregistered guests."
+    },
+    {
+        "question": "Do Lux rooms have separate bathrooms?",
+        "answer": "Yes, Lux rooms provide modern bathrooms."
+    },
+    {
+        "question": "Are there rules for room noise?",
+        "answer": "Yes, guests should not make noise or disturb other guests."
+    },
+    {
+        "question": "Is WiFi free?",
+        "answer": "Yes, WiFi is available free of charge in all rooms."
+    }
+]
